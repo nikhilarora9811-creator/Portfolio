@@ -114,17 +114,43 @@ export const cvData = {
   certifications: [
     {
       id: 1,
-      title: "Certification of Appreciation",
-      organization: "Altior MUN - Niti Ayog",
-      description: "Served as organisation member at the maiden edition of Altior Delhi Model United Nations 2023",
-      date: "August 2023"
+      title: "Master Course Completion Certificate",
+      organization: "Digital Marketing & Graphic Design",
+      description: "Successfully completed comprehensive master course in Digital Marketing and Graphic Design covering SEO, SEM, SMM, and advanced design tools",
+      date: "2019 - 2021",
+      category: "professional"
     },
     {
       id: 2,
+      title: "Vice President - Elan Fashion Society",
+      organization: "Elan Fashion Society",
+      description: "Facilitated as Vice President, developed and executed complete social media content strategies and led content creation initiatives for the society",
+      date: "2023 - 2025",
+      category: "leadership"
+    },
+    {
+      id: 3,
+      title: "Bronze Medal - Intercollege Boxing Championship",
+      organization: "Sports Achievement",
+      description: "Achieved Bronze level in intercollege boxing match demonstrating discipline, determination and competitive spirit",
+      date: "2025",
+      category: "sports"
+    },
+    {
+      id: 4,
+      title: "Certification of Appreciation",
+      organization: "Altior MUN - Niti Ayog",
+      description: "Served as organisation member at the maiden edition of Altior Delhi Model United Nations 2023",
+      date: "August 2023",
+      category: "activities"
+    },
+    {
+      id: 5,
       title: "Certification of Appreciation",
       organization: "G-20 Culture Council - G-20 Summit",
       description: "Extraordinary contribution in Volunteering and making G-20 culture-cum-academic activities a success",
-      date: "October 2023"
+      date: "October 2023",
+      category: "activities"
     }
   ],
   
