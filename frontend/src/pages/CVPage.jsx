@@ -420,21 +420,98 @@ const CVPage = () => {
           <motion.div variants={itemVariants}>
             <h3 className="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
               <Award className="w-6 h-6 text-teal-600" />
-              Achievements & Activities
+              Achievements, Certifications & Activities
             </h3>
-            <div className="grid md:grid-cols-2 gap-6">
-              {cvData.certifications.map((cert) => (
-                <motion.div
-                  key={cert.id}
-                  whileHover={{ scale: 1.03 }}
-                  className="p-6 border-2 border-teal-200 rounded-xl bg-gradient-to-br from-teal-50 to-white hover:shadow-lg transition-all"
-                >
-                  <h4 className="font-semibold text-slate-900 mb-2">{cert.title}</h4>
-                  <p className="text-teal-600 font-medium mb-2">{cert.organization}</p>
-                  <p className="text-sm text-slate-600 mb-2">{cert.description}</p>
-                  <Badge variant="outline">{cert.date}</Badge>
-                </motion.div>
-              ))}
+            
+            {/* Professional Certifications */}
+            <div className="mb-8">
+              <h4 className="text-lg font-semibold text-teal-700 mb-4 flex items-center gap-2">
+                <Code className="w-5 h-5" />
+                Professional Certifications
+              </h4>
+              <div className="grid md:grid-cols-2 gap-6">
+                {cvData.certifications.filter(cert => cert.category === 'professional').map((cert) => (
+                  <motion.div
+                    key={cert.id}
+                    whileHover={{ scale: 1.03 }}
+                    className="p-6 border-2 border-teal-200 rounded-xl bg-gradient-to-br from-teal-50 to-white hover:shadow-lg transition-all"
+                  >
+                    <h4 className="font-semibold text-slate-900 mb-2">{cert.title}</h4>
+                    <p className="text-teal-600 font-medium mb-2">{cert.organization}</p>
+                    <p className="text-sm text-slate-600 mb-2">{cert.description}</p>
+                    <Badge variant="outline">{cert.date}</Badge>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Leadership & Society */}
+            <div className="mb-8">
+              <h4 className="text-lg font-semibold text-purple-700 mb-4 flex items-center gap-2">
+                <Briefcase className="w-5 h-5" />
+                Leadership & Society
+              </h4>
+              <div className="grid md:grid-cols-2 gap-6">
+                {cvData.certifications.filter(cert => cert.category === 'leadership').map((cert) => (
+                  <motion.div
+                    key={cert.id}
+                    whileHover={{ scale: 1.03 }}
+                    className="p-6 border-2 border-purple-200 rounded-xl bg-gradient-to-br from-purple-50 to-white hover:shadow-lg transition-all"
+                  >
+                    <h4 className="font-semibold text-slate-900 mb-2">{cert.title}</h4>
+                    <p className="text-purple-600 font-medium mb-2">{cert.organization}</p>
+                    <p className="text-sm text-slate-600 mb-2">{cert.description}</p>
+                    <Badge className="bg-purple-100 text-purple-700">{cert.date}</Badge>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Sports Achievement */}
+            <div className="mb-8">
+              <h4 className="text-lg font-semibold text-orange-700 mb-4 flex items-center gap-2">
+                <Target className="w-5 h-5" />
+                Sports Achievement
+              </h4>
+              <div className="grid md:grid-cols-2 gap-6">
+                {cvData.certifications.filter(cert => cert.category === 'sports').map((cert) => (
+                  <motion.div
+                    key={cert.id}
+                    whileHover={{ scale: 1.03, rotate: 1 }}
+                    className="p-6 border-2 border-orange-200 rounded-xl bg-gradient-to-br from-orange-50 to-white hover:shadow-lg transition-all"
+                  >
+                    <div className="flex items-start justify-between mb-2">
+                      <h4 className="font-semibold text-slate-900">{cert.title}</h4>
+                      <Badge className="bg-orange-500 text-white">🥉 Bronze</Badge>
+                    </div>
+                    <p className="text-orange-600 font-medium mb-2">{cert.organization}</p>
+                    <p className="text-sm text-slate-600 mb-2">{cert.description}</p>
+                    <Badge variant="outline">{cert.date}</Badge>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Activities & Social Contributions */}
+            <div>
+              <h4 className="text-lg font-semibold text-blue-700 mb-4 flex items-center gap-2">
+                <Star className="w-5 h-5" />
+                Activities & Social Contributions
+              </h4>
+              <div className="grid md:grid-cols-2 gap-6">
+                {cvData.certifications.filter(cert => cert.category === 'activities').map((cert) => (
+                  <motion.div
+                    key={cert.id}
+                    whileHover={{ scale: 1.03 }}
+                    className="p-6 border-2 border-blue-200 rounded-xl bg-gradient-to-br from-blue-50 to-white hover:shadow-lg transition-all"
+                  >
+                    <h4 className="font-semibold text-slate-900 mb-2">{cert.title}</h4>
+                    <p className="text-blue-600 font-medium mb-2">{cert.organization}</p>
+                    <p className="text-sm text-slate-600 mb-2">{cert.description}</p>
+                    <Badge variant="outline">{cert.date}</Badge>
+                  </motion.div>
+                ))}
+              </div>
             </div>
           </motion.div>
         </div>
