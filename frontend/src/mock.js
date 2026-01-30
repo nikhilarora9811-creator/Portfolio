@@ -1,69 +1,85 @@
 export const cvData = {
   personal: {
-    name: "Alex Morgan",
-    title: "Digital & Graphic Designer",
-    tagline: "Creating compelling visual experiences that drive engagement and tell stories",
-    email: "alex.morgan@email.com",
-    phone: "+1 (555) 123-4567",
-    location: "San Francisco, CA",
-    bio: "Passionate designer with 5+ years of experience crafting beautiful digital and print designs. I specialize in brand identity, UI/UX design, and visual storytelling. My work combines strategic thinking with aesthetic excellence to create memorable experiences that resonate with audiences.",
+    name: "Nikhil Arora",
+    title: "Digital & Graphic Designer | SEO Expert",
+    tagline: "Creating compelling visual experiences and driving organic growth through strategic SEO",
+    email: "Nikhilarora9818@gmail.com",
+    phone: "+91 9818522105",
+    location: "Kingsway Camp, New Delhi, India",
+    bio: "Expert in digital and graphic design with over 3 years of experience in creating visually compelling designs for various platforms. Proficient in industry-standard software with a focus on delivering creative solutions that meet client objectives and enhance user experience. Specialized in SEO, digital marketing, and brand identity with proven track record of driving results.",
     social: {
-      linkedin: "https://linkedin.com/in/alexmorgan",
-      behance: "https://behance.net/alexmorgan",
-      dribbble: "https://dribbble.com/alexmorgan",
-      instagram: "https://instagram.com/alexmorgan.design"
-    }
+      linkedin: "https://www.linkedin.com/in/nikhil-arora",
+      behance: "#",
+      portfolio: "#",
+      instagram: "#"
+    },
+    languages: [
+      { name: "English", level: "Fluent" },
+      { name: "Hindi", level: "Fluent" }
+    ]
   },
   
   skills: [
-    { name: "Adobe Photoshop", level: 95 },
-    { name: "Adobe Illustrator", level: 90 },
-    { name: "Figma", level: 92 },
-    { name: "Adobe InDesign", level: 85 },
-    { name: "Adobe XD", level: 88 },
-    { name: "Sketch", level: 80 },
-    { name: "After Effects", level: 75 },
-    { name: "Procreate", level: 82 },
-    { name: "Brand Design", level: 93 },
-    { name: "UI/UX Design", level: 89 },
-    { name: "Typography", level: 91 },
-    { name: "Web Design", level: 87 }
+    { name: "SEO (Search Engine Optimization)", level: 95, category: "digital" },
+    { name: "Adobe Photoshop", level: 92, category: "design" },
+    { name: "Adobe Illustrator", level: 90, category: "design" },
+    { name: "Google Analytics", level: 88, category: "analytics" },
+    { name: "SEM (Search Engine Marketing)", level: 85, category: "digital" },
+    { name: "Semrush", level: 90, category: "seo-tools" },
+    { name: "Ahrefs", level: 88, category: "seo-tools" },
+    { name: "Adobe Premiere Pro", level: 85, category: "design" },
+    { name: "CorelDraw", level: 87, category: "design" },
+    { name: "Adobe InDesign", level: 83, category: "design" },
+    { name: "Canva", level: 90, category: "design" },
+    { name: "WordPress", level: 88, category: "web" },
+    { name: "Social Media Marketing (SMM)", level: 92, category: "digital" },
+    { name: "Video Editing", level: 87, category: "design" },
+    { name: "AI-Powered Productivity", level: 90, category: "ai" },
+    { name: "AI Content Enhancement", level: 88, category: "ai" },
+    { name: "Google Ads", level: 85, category: "digital" },
+    { name: "Moz", level: 82, category: "seo-tools" },
+    { name: "Hotjar", level: 80, category: "analytics" }
   ],
   
   experience: [
     {
       id: 1,
-      title: "Senior Graphic Designer",
-      company: "Creative Studio Inc.",
-      period: "2021 - Present",
-      description: "Lead designer for major brand campaigns and digital products. Managed a team of 3 junior designers and collaborated with cross-functional teams.",
+      title: "Freelance Digital Marketing & Design Specialist",
+      company: "Self-Employed",
+      period: "2022 - Present",
+      type: "current",
+      description: "Developing tailored digital marketing strategies for various clients to enhance their online presence. Managing comprehensive SEO, SEM, and SMM campaigns leading to significant traffic and engagement growth.",
       achievements: [
-        "Redesigned brand identity increasing client engagement by 45%",
-        "Led design for 20+ successful product launches",
-        "Mentored junior designers and established design systems"
+        "Designed visually appealing and brand-consistent graphics for social media, websites, and marketing materials",
+        "Successfully managed multiple client projects with proven ROI improvements",
+        "Specialized in AI-powered workflow optimization to enhance productivity and efficiency"
       ]
     },
     {
       id: 2,
-      title: "Graphic Designer",
-      company: "Digital Agency Co.",
-      period: "2019 - 2021",
-      description: "Designed marketing materials, social media graphics, and web interfaces for diverse clients across tech, fashion, and lifestyle industries.",
+      title: "SEO Executive",
+      company: "DG Royals Pvt. Ltd.",
+      period: "2020 - 2022",
+      type: "past",
+      description: "Led comprehensive SEO strategies and digital marketing initiatives. Focused on technical optimization and content strategy.",
       achievements: [
-        "Created visual designs for 50+ client projects",
-        "Improved workflow efficiency by 30% through new design processes",
-        "Won 'Best Campaign Design' award 2020"
+        "Conducted on-site and off-site analysis of competitors",
+        "Led keyword research, optimized content, and analyzed competitors' backlinks",
+        "Monitored daily SEO performance and improved company website usability",
+        "Implemented data-driven strategies resulting in measurable traffic growth"
       ]
     },
     {
       id: 3,
-      title: "Junior Designer",
-      company: "Startup Design Hub",
-      period: "2018 - 2019",
-      description: "Supported senior designers in creating brand assets, marketing collateral, and digital designs for startup clients.",
+      title: "SEO Intern",
+      company: "DG Royals Pvt. Ltd.",
+      period: "2019 - 2020",
+      type: "past",
+      description: "Started career in digital marketing with focus on search engine optimization and technical SEO.",
       achievements: [
-        "Contributed to 30+ brand identity projects",
-        "Developed illustration style guide adopted company-wide"
+        "Developed and executed successful SEO strategies",
+        "Handled On-Page SEO and reviewed technical SEO issues",
+        "Generated comprehensive reports on traffic, rankings, and SEO performance"
       ]
     }
   ],
@@ -71,70 +87,112 @@ export const cvData = {
   education: [
     {
       id: 1,
-      degree: "Bachelor of Fine Arts (BFA)",
-      major: "Graphic Design",
-      school: "California College of the Arts",
-      period: "2014 - 2018",
-      honors: "Graduated with Honors, Dean's List 2016-2018"
+      degree: "Bachelor's Degree",
+      major: "Graduation (Pursuing)",
+      school: "Delhi University",
+      period: "Present",
+      honors: ""
     },
     {
       id: 2,
-      degree: "Certificate Program",
-      major: "UI/UX Design",
-      school: "Interaction Design Foundation",
-      period: "2020",
-      honors: "Specialization in Mobile Design"
+      degree: "Master Certification",
+      major: "Digital Marketing & Graphic Design",
+      school: "DG Royals Institute, Delhi",
+      period: "Completed",
+      honors: "Certified Master Course"
+    },
+    {
+      id: 3,
+      degree: "Higher Secondary Education",
+      major: "12th Grade",
+      school: "NIOS Board",
+      period: "Completed",
+      honors: ""
+    }
+  ],
+  
+  certifications: [
+    {
+      id: 1,
+      title: "Certification of Appreciation",
+      organization: "Altior MUN - Niti Ayog",
+      description: "Served as organisation member at the maiden edition of Altior Delhi Model United Nations 2023",
+      date: "August 2023"
+    },
+    {
+      id: 2,
+      title: "Certification of Appreciation",
+      organization: "G-20 Culture Council - G-20 Summit",
+      description: "Extraordinary contribution in Volunteering and making G-20 culture-cum-academic activities a success",
+      date: "October 2023"
     }
   ],
   
   portfolio: [
     {
       id: 1,
-      title: "Tech Startup Branding",
-      category: "Brand Identity",
-      description: "Complete brand identity design including logo, color palette, typography, and brand guidelines for an AI-powered SaaS platform.",
-      tags: ["Branding", "Logo Design", "Visual Identity"],
-      color: "#14B8A6"
+      title: "RoyalsChicByPriti",
+      category: "Digital Marketing",
+      description: "Developed comprehensive digital marketing strategies to enhance online presence including social media ads, video creation, and video editing. Successfully increased brand visibility and engagement across multiple platforms.",
+      tags: ["Digital Marketing", "Social Media", "Video Editing", "Content Strategy"],
+      color: "#EC4899",
+      duration: "2 months",
+      role: "Digital Marketing Specialist"
     },
     {
       id: 2,
-      title: "E-commerce App UI",
-      category: "UI/UX Design",
-      description: "Modern mobile app interface design for fashion e-commerce platform with focus on user experience and conversion optimization.",
-      tags: ["UI Design", "Mobile App", "E-commerce"],
-      color: "#F97316"
+      title: "LawsFirmOfIndia",
+      category: "Web Design",
+      description: "Complete website redesign project for a professional law firm. Delivered modern, user-friendly interface while maintaining client confidentiality and security standards.",
+      tags: ["Web Redesign", "UI/UX", "Professional Services"],
+      color: "#3B82F6",
+      duration: "Confidential",
+      role: "Web Designer"
     },
     {
       id: 3,
-      title: "Magazine Editorial",
-      category: "Print Design",
-      description: "Layout design and art direction for a 40-page lifestyle magazine featuring bold typography and creative compositions.",
-      tags: ["Editorial", "Layout", "Print"],
-      color: "#8B5CF6"
+      title: "GiggsMeat",
+      category: "SEO Optimization",
+      description: "Long-term SEO project focused on improving search engine rankings and organic traffic. Implemented comprehensive on-page and off-page SEO strategies resulting in significant Google ranking improvements.",
+      tags: ["SEO", "Google Ranking", "Organic Traffic", "Analytics"],
+      color: "#10B981",
+      duration: "1+ year",
+      role: "SEO Specialist"
     },
     {
       id: 4,
-      title: "Social Media Campaign",
+      title: "DigitalYetch",
       category: "Digital Marketing",
-      description: "Visual campaign design for Instagram and Facebook promoting sustainable fashion brand, resulting in 200% engagement increase.",
-      tags: ["Social Media", "Campaign", "Graphics"],
-      color: "#EC4899"
+      description: "Co-founded and developed digital marketing website with comprehensive service offerings. Built from ground up including branding, website development, and marketing strategies.",
+      tags: ["Co-founder", "Web Development", "Digital Strategy"],
+      color: "#8B5CF6",
+      duration: "Partnership Project",
+      role: "Co-founder & Developer"
     },
     {
       id: 5,
-      title: "Website Redesign",
-      category: "Web Design",
-      description: "Complete website redesign for creative agency, featuring modern aesthetics, smooth animations, and improved user journey.",
-      tags: ["Web Design", "UI/UX", "Responsive"],
-      color: "#3B82F6"
+      title: "DreamsToTravels",
+      category: "Travel & Tourism",
+      description: "Collaborated on creating a comprehensive travel website featuring destination guides, booking integration, and engaging visual content. Focused on user experience and conversion optimization.",
+      tags: ["Web Design", "Content Creation", "Tourism"],
+      color: "#F97316",
+      duration: "Partnership Project",
+      role: "Co-developer"
     },
     {
       id: 6,
-      title: "Packaging Design",
-      category: "Product Design",
-      description: "Premium packaging design for organic skincare line, combining minimalist aesthetics with sustainable materials.",
-      tags: ["Packaging", "Product", "Branding"],
-      color: "#10B981"
+      title: "DG Royals Institute",
+      category: "Education & Training",
+      description: "Worked on comprehensive digital marketing and design projects for the institute where I completed my digital and graphic design certification. Contributed to various educational and promotional materials.",
+      tags: ["Education", "Digital Marketing", "Graphic Design"],
+      color: "#14B8A6",
+      duration: "Training Period",
+      role: "Student & Contributor"
     }
+  ],
+  
+  seoTools: [
+    "Semrush", "Ahrefs", "Moz", "Google Analytics", "Google Search Console",
+    "Google Ads", "Webmaster Tools", "Spyfu", "Vid IQ", "Keywordtool.io", "Hotjar"
   ]
 };
