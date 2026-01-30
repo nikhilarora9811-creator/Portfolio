@@ -3,12 +3,12 @@ export const cvData = {
     name: "Nikhil Arora",
     title: "Digital & Graphic Designer | SEO Expert",
     tagline: "Creating compelling visual experiences and driving organic growth through strategic SEO",
-    email: "Nikhilarora9818@gmail.com",
+    email: "nikhilarora9818@gmail.com",
     phone: "+91 9818522105",
     location: "Kingsway Camp, New Delhi, India",
-    bio: "Expert in digital and graphic design with over 3 years of experience in creating visually compelling designs for various platforms. Proficient in industry-standard software with a focus on delivering creative solutions that meet client objectives and enhance user experience. Specialized in SEO, digital marketing, and brand identity with proven track record of driving results.",
+    bio: "Creative designer and SEO specialist with 3+ years of transforming brands through stunning visuals and data-driven strategies. I blend artistic vision with technical expertise to deliver results that matter. From ranking websites on Google to crafting eye-catching designs, I bring ideas to life with passion and precision.",
     social: {
-      linkedin: "https://www.linkedin.com/in/nikhil-arora",
+      linkedin: "https://www.linkedin.com/in/nikhil-arora-2b9926240/",
       behance: "#",
       portfolio: "#",
       instagram: "#"
